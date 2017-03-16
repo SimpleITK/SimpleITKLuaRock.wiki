@@ -7,8 +7,8 @@ If you would prefer to build a different version of SimpleITK, you need a custom
     package = 'SimpleITK'
     version = 'x.0-0'
     source  = {
-        url    = 'file://testrock.tgz',
-        dir = 'testrock',
+        url    = 'file://SimpleITKLuarock.tgz',
+        dir = 'SimpleITKLuarock',
     }
     description = {
         summary  = "A Lua binding to SimpleITK.",
@@ -31,3 +31,5 @@ If you would prefer to build a different version of SimpleITK, you need a custom
         },
         copy_directories = { "doc", "examples" }
     }
+
+Note that the only difference between this rockspec and the standard version is the **source** section.  In this rockspec the source points to a local tar file.

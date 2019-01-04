@@ -1,4 +1,4 @@
-Each release of the SimpleITK Luarock is tied to a specific release of SimpleITK.  For example the 1.0 SimpleITK Luarock downloads v1.0 of SimpleITK from GitHub.
+Each release of the SimpleITK Luarock is tied to a specific release of SimpleITK.  For example the 1.2 SimpleITK Luarock downloads v1.2 of SimpleITK from GitHub.
 
 If you would prefer to build a different version of SimpleITK, you need a custom version of the rockspec file.  Here is what such a rockspec file would look like.
 
